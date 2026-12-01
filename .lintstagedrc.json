@@ -1,6 +1,6 @@
 {
   "*.cs": ["dotnet jb cleanupcode"],
-  "*.json": ["prettier --write"],
+  "*.json": ["oxfmt"],
   "*.py": ["python -m black"],
-  "*.ts": ["prettier --write"]
+  "*.ts": ["oxfmt"]
 }

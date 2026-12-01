@@ -1,8 +1,8 @@
 import { readFileSync } from 'node:fs'
-import { type Arith, type Context, init as initZ3, type IntNum } from 'z3-solver'
 
 import { runExamples, runSolution } from '@magiczne/advent-of-code-ts-core/aoc'
 import { combinationsWithoutRepetition } from '@magiczne/advent-of-code-ts-core/combinatorics'
+import { type Arith, type Context, init as initZ3, type IntNum } from 'z3-solver'
 
 interface InputLine {
   lights: ReadonlyArray<boolean>

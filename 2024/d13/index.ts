@@ -1,8 +1,8 @@
 import { readFileSync } from 'node:fs'
-import { Context, init as initZ3, IntNum } from 'z3-solver'
 
 import { runExamples, runSolution } from '@magiczne/advent-of-code-ts-core/aoc'
 import { Vec2 } from '@magiczne/advent-of-code-ts-core/math'
+import { Context, init as initZ3, IntNum } from 'z3-solver'
 
 interface Machine {
   buttonA: Vec2

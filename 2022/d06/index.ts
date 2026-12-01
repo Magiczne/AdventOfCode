@@ -1,5 +1,6 @@
-import { runExamples, runSolution } from '@magiczne/advent-of-code-ts-core/aoc'
 import { readFileSync } from 'node:fs'
+
+import { runExamples, runSolution } from '@magiczne/advent-of-code-ts-core/aoc'
 
 const findMarkerPosition = (packet: string, markerLength: number): number => {
   for (let i = 0; i < packet.length; i++) {

@@ -1,9 +1,9 @@
-import { Heap } from 'heap-js'
+import { readFileSync } from 'fs'
 
 import { runExamples, runSolution } from '@magiczne/advent-of-code-ts-core/aoc'
 import { Direction, Vec2 } from '@magiczne/advent-of-code-ts-core/math'
 import { Matrix, ObjectSet } from '@magiczne/advent-of-code-ts-core/structures'
-import { readFileSync } from 'fs'
+import { Heap } from 'heap-js'
 
 interface Input {
   map: Matrix<'.' | '#'>

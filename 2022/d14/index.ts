@@ -1,6 +1,7 @@
+import { readFileSync } from 'node:fs'
+
 import { runExamples, runSolution } from '@magiczne/advent-of-code-ts-core/aoc'
 import { windows } from '@magiczne/advent-of-code-ts-core/array'
-import { readFileSync } from 'node:fs'
 import { range, xprod } from 'ramda'
 
 type Point = { x: number; y: number }

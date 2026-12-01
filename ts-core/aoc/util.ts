@@ -1,6 +1,7 @@
-import chalk from 'chalk'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
+
+import chalk from 'chalk'
 
 const rootDirectory = join(dirname(fileURLToPath(import.meta.url)), '../../')
 

@@ -1,28 +1,9 @@
 {
   "name": "@magiczne/advent-of-code",
   "private": true,
-  "repository": "git@github.com:Magiczne/AdvenfOfCode.git",
-  "author": "Michał Kleszczyński <michalkamilkleszczynski@gmail.com>",
   "license": "MIT",
-  "scripts": {
-    "aoc": "tsx",
-    "dotnet": "dotnet run --project",
-    "elixir": "elixir",
-    "postinstall": "husky",
-    "prepare": "husky",
-    "py": "py"
-  },
-  "devDependencies": {
-    "@turbo/gen": "^2.11.13",
-    "@types/node": "^24.19.4",
-    "husky": "^9.1.7",
-    "lint-staged": "^16.4.0",
-    "prettier": "^3.10.1",
-    "prettier-plugin-organize-imports": "^4.3.0",
-    "tsx": "^4.23.15",
-    "turbo": "^2.11.13",
-    "typescript": "^6.0.3"
-  },
+  "author": "Michał Kleszczyński <michalkamilkleszczynski@gmail.com>",
+  "repository": "git@github.com:Magiczne/AdvenfOfCode.git",
   "workspaces": [
     "2016",
     "2017",
@@ -36,5 +17,23 @@
     "tsconfig",
     "ts-core"
   ],
-  "packageManager": "yarn@4.5.1"
+  "scripts": {
+    "aoc": "tsx",
+    "dotnet": "dotnet run --project",
+    "elixir": "elixir",
+    "postinstall": "husky",
+    "prepare": "husky",
+    "py": "py"
+  },
+  "devDependencies": {
+    "@turbo/gen": "^2.11.13",
+    "@types/node": "^24.19.4",
+    "husky": "^9.1.7",
+    "lint-staged": "^16.4.0",
+    "oxfmt": "^0.81.0",
+    "tsx": "^4.23.15",
+    "turbo": "^2.11.13",
+    "typescript": "^6.0.3"
+  },
+  "packageManager": "yarn@4.19.0"
 }

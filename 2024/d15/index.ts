@@ -1,10 +1,10 @@
-import chalk from 'chalk'
 import { readFileSync } from 'node:fs'
 import { createInterface } from 'node:readline/promises'
 
 import { runExamples, runSolution } from '@magiczne/advent-of-code-ts-core/aoc'
 import { Direction, Vec2 } from '@magiczne/advent-of-code-ts-core/math'
 import { printMatrix } from '@magiczne/advent-of-code-ts-core/matrix'
+import chalk from 'chalk'
 
 type Item = '.' | 'O' | '#' | '[' | ']'
 interface BigBox {

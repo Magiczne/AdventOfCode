@@ -1,12 +1,12 @@
 {
   "name": "@magiczne/advent-of-code-2018",
   "private": true,
-  "author": "Michał Kleszczyński <michalkamilkleszczynski@gmail.com>",
   "license": "MIT",
+  "author": "Michał Kleszczyński <michalkamilkleszczynski@gmail.com>",
   "type": "module",
   "scripts": {
     "check": "tsc --noEmit",
-    "format": "prettier --write ."
+    "format": "oxfmt"
   },
   "dependencies": {
     "radash": "^12.1.1"
@@ -14,7 +14,7 @@
   "devDependencies": {
     "@types/node": "^24.19.4",
     "chalk": "^5.6.2",
-    "prettier": "^3.10.1",
+    "oxfmt": "^0.81.0",
     "typescript": "^6.0.3"
   }
 }

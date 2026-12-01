@@ -21,7 +21,7 @@ export default defineConfig({
   sortPackageJson: {
     sortScripts: true,
   },
-  tabWidth: 4,
+  tabWidth: 2,
   trailingComma: 'all',
   useTabs: false,
   vueIndentScriptAndStyle: false,

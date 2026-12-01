@@ -1,6 +1,7 @@
+import { readFileSync } from 'node:fs'
+
 import { runExamples, runSolution } from '@magiczne/advent-of-code-ts-core/aoc'
 import { isUpperCaseLetter } from '@magiczne/advent-of-code-ts-core/string'
-import { readFileSync } from 'node:fs'
 import { cluster, last } from 'radash'
 import { transpose } from 'ramda'
 

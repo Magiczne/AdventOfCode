@@ -1,5 +1,6 @@
 import { existsSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
+
 import { examplePart1, examplePart2, rootDirectory } from './util'
 
 const runExamples = async <TInput, TPart1Result, TPart2Result>(

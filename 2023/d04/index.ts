@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
-import { counting } from 'radash'
 
 import { runExamples, runSolution } from '@magiczne/advent-of-code-ts-core/aoc'
+import { counting } from 'radash'
 
 import { Card } from './card'
 

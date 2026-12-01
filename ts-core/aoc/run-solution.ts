@@ -1,4 +1,5 @@
 import { join } from 'node:path'
+
 import { rootDirectory, solutionPart1, solutionPart2 } from './util'
 
 const runSolution = async <TInput, TPart1Result, TPart2Result>(

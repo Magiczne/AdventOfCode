@@ -125,7 +125,7 @@ const part2 = (data: Input): string => {
   // Fucking bigints...
   // If not used we overflow and get negative values
   const output = (a: bigint): bigint => {
-    const magic = a % 8n ^ 5n
+    const magic = (a % 8n) ^ 5n
 
     return (magic ^ 6n ^ (a >> magic)) % 8n
   }

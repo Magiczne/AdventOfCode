@@ -1,7 +1,8 @@
+import { readFileSync } from 'node:fs'
+
 import { runExamples, runSolution } from '@magiczne/advent-of-code-ts-core/aoc'
 import { intersection } from '@magiczne/advent-of-code-ts-core/array'
 import { isUpperCase } from '@magiczne/advent-of-code-ts-core/string'
-import { readFileSync } from 'node:fs'
 import { cluster, unique } from 'radash'
 
 type Rucksack = [Array<string>, Array<string>]

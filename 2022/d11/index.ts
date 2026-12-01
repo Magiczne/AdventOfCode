@@ -1,5 +1,6 @@
-import { runExamples, runSolution } from '@magiczne/advent-of-code-ts-core/aoc'
 import { readFileSync } from 'node:fs'
+
+import { runExamples, runSolution } from '@magiczne/advent-of-code-ts-core/aoc'
 import { last } from 'radash'
 
 interface Monkey {

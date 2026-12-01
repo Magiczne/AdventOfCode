@@ -1,6 +1,7 @@
-import { runExamples, runSolution } from '@magiczne/advent-of-code-ts-core/aoc'
 import { readFileSync } from 'node:fs'
 import { sep } from 'node:path'
+
+import { runExamples, runSolution } from '@magiczne/advent-of-code-ts-core/aoc'
 
 type Position = { x: number; y: number }
 type Dataset = {

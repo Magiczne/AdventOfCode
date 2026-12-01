@@ -1,5 +1,6 @@
-import { runExamples, runSolution } from '@magiczne/advent-of-code-ts-core/aoc'
 import { readFileSync } from 'node:fs'
+
+import { runExamples, runSolution } from '@magiczne/advent-of-code-ts-core/aoc'
 
 type Packet = Array<number | Packet>
 type PacketPair = [Packet, Packet]

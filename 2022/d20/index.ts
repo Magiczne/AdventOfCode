@@ -1,6 +1,7 @@
+import { readFileSync } from 'node:fs'
+
 import { runExamples, runSolution } from '@magiczne/advent-of-code-ts-core/aoc'
 import { CircularLinkedList, LinkedListNode } from '@magiczne/advent-of-code-ts-core/structures'
-import { readFileSync } from 'node:fs'
 
 const part2DecryptionKey = 811589153
 

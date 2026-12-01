@@ -1,5 +1,6 @@
-import { runExamples, runSolution } from '@magiczne/advent-of-code-ts-core/aoc'
 import { readFileSync } from 'node:fs'
+
+import { runExamples, runSolution } from '@magiczne/advent-of-code-ts-core/aoc'
 
 const goUpCommand = '$ cd ..'
 const numericStrings = ['0', '1', '2', '3', '4', '5', '6', '7', '8', '9']

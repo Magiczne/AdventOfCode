@@ -1,12 +1,12 @@
 {
   "name": "@magiczne/advent-of-code-2022",
   "private": true,
-  "author": "Michał Kleszczyński <michalkamilkleszczynski@gmail.com>",
   "license": "MIT",
+  "author": "Michał Kleszczyński <michalkamilkleszczynski@gmail.com>",
   "type": "module",
   "scripts": {
     "check": "tsc --noEmit",
-    "format": "prettier --write ."
+    "format": "oxfmt"
   },
   "dependencies": {
     "@types/node": "^24.19.4",
