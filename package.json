@@ -17,6 +17,7 @@
     "tsconfig",
     "ts-core"
   ],
+  "type": "module",
   "scripts": {
     "aoc": "tsx",
     "dotnet": "dotnet run --project",
