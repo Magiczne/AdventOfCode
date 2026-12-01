@@ -1,5 +1,5 @@
 import { Range } from '@magiczne/advent-of-code-ts-core/structures'
-import { first, last, unique } from 'radash'
+import { first, last, unique } from 'radashi'
 
 const enum Category {
   Seed = 'seed',

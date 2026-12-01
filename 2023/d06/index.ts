@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 
 import { runExamples, runSolution } from '@magiczne/advent-of-code-ts-core/aoc'
-import { zip } from 'radash'
+import { zip } from 'radashi'
 
 import { Race } from './race'
 

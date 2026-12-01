@@ -9,7 +9,7 @@
     "format": "oxfmt"
   },
   "dependencies": {
-    "radash": "^12.1.1",
+    "radashi": "^13.0.0",
     "z3-solver": "^4.16.0"
   },
   "devDependencies": {

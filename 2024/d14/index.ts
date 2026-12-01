@@ -4,7 +4,7 @@ import { createInterface } from 'node:readline/promises'
 
 import { runExamples, runSolution } from '@magiczne/advent-of-code-ts-core/aoc'
 import { Vec2 } from '@magiczne/advent-of-code-ts-core/math'
-import { group } from 'radash'
+import { group } from 'radashi'
 
 interface Robot {
   position: Vec2

@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs'
 
 import { runExamples, runSolution } from '@magiczne/advent-of-code-ts-core/aoc'
 import { isUpperCaseLetter } from '@magiczne/advent-of-code-ts-core/string'
-import { cluster, last } from 'radash'
+import { cluster, last } from 'radashi'
 import { transpose } from 'ramda'
 
 type Stack = Array<Uppercase<string>>

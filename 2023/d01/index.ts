@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs'
 
 import { runExamples, runSolution } from '@magiczne/advent-of-code-ts-core/aoc'
 import { isNumeric } from '@magiczne/advent-of-code-ts-core/string'
-import { first, last } from 'radash'
+import { first, last } from 'radashi'
 
 const part1 = (data: ReadonlyArray<string>): number => {
   return data

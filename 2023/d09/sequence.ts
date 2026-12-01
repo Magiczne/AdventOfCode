@@ -1,4 +1,4 @@
-import { first, last } from 'radash'
+import { first, last } from 'radashi'
 
 class Sequence {
   constructor(public readonly data: ReadonlyArray<number>) {}

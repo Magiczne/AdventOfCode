@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 
 import { runExamples, runSolution } from '@magiczne/advent-of-code-ts-core/aoc'
-import { range } from 'radash'
+import { range } from 'radashi'
 
 interface Line {
   from: string

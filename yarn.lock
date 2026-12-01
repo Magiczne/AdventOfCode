@@ -486,7 +486,7 @@ __metadata:
     "@types/ramda": "npm:^0.31.1"
     boxen: "npm:^8.0.1"
     chalk: "npm:^5.6.2"
-    radash: "npm:^12.1.1"
+    radashi: "npm:^13.0.0"
     ramda: "npm:^0.32.0"
     typescript: "npm:^6.0.3"
   languageName: unknown
@@ -500,7 +500,7 @@ __metadata:
     "@types/ramda": "npm:^0.31.1"
     boxen: "npm:^8.0.1"
     chalk: "npm:^5.6.2"
-    radash: "npm:^12.1.1"
+    radashi: "npm:^13.0.0"
     ramda: "npm:^0.32.0"
     typescript: "npm:^6.0.3"
   languageName: unknown
@@ -513,7 +513,7 @@ __metadata:
     "@types/node": "npm:^24.19.4"
     chalk: "npm:^5.6.2"
     heap-js: "npm:^2.7.3"
-    radash: "npm:^12.1.1"
+    radashi: "npm:^13.0.0"
     typescript: "npm:^6.0.3"
     z3-solver: "npm:^4.16.0"
   languageName: unknown
@@ -526,7 +526,7 @@ __metadata:
     "@types/node": "npm:^24.19.4"
     chalk: "npm:^5.6.2"
     oxfmt: "npm:^0.81.0"
-    radash: "npm:^12.1.1"
+    radashi: "npm:^13.0.0"
     typescript: "npm:^6.0.3"
     z3-solver: "npm:^4.16.0"
   languageName: unknown
@@ -539,7 +539,7 @@ __metadata:
     "@types/node": "npm:^24.10.1"
     chalk: "npm:^5.6.2"
     oxfmt: "npm:^0.81.0"
-    radash: "npm:^12.1.1"
+    radashi: "npm:^13.0.0"
     typescript: "npm:^6.0.3"
     z3-solver: "npm:^4.15.4"
   languageName: unknown
@@ -1821,6 +1821,13 @@ __metadata:
   version: 12.1.1
   resolution: "radash@npm:12.1.1"
   checksum: 10/2145709ac952009b58ff9135661cffd695ee02ee0820c8de577c10372d8c91549a74c97e2743e58910572ed3ea3aab598a8c03217313b04f6073f9257f3d965b
+  languageName: node
+  linkType: hard
+
+"radashi@npm:^13.0.0":
+  version: 13.1.2
+  resolution: "radashi@npm:13.1.2"
+  checksum: 10/c5ec9f35e272048fbce3af739b228b32c5cde11ab7f0c5d753deb5012f2d3a38789572bd9749d363da591959e913ccea2a958636dbe27190c49f4ece1ccfccb0
   languageName: node
   linkType: hard
 

@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 
 import { runExamples, runSolution } from '@magiczne/advent-of-code-ts-core/aoc'
-import { max } from 'radash'
+import { max } from 'radashi'
 
 const enum CellType {
   Nothing = 'N',

@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 
 import { runExamples, runSolution } from '@magiczne/advent-of-code-ts-core/aoc'
-import { last } from 'radash'
+import { last } from 'radashi'
 
 // x = 0, y = 0 at bottom left
 type Direction = 'U' | 'R' | 'D' | 'L'

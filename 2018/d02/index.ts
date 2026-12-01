@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 
 import { runExamples, runSolution } from '@magiczne/advent-of-code-ts-core/aoc'
-import { counting } from 'radash'
+import { counting } from 'radashi'
 
 const part1 = (data: ReadonlyArray<string>): number => {
   const countedData = data.map(line => {

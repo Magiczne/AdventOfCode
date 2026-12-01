@@ -1,4 +1,4 @@
-import { range } from 'radash'
+import { range } from 'radashi'
 
 class Race {
   constructor(

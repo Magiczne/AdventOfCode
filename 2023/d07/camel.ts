@@ -1,4 +1,4 @@
-import { counting } from 'radash'
+import { counting } from 'radashi'
 import { identity } from 'ramda'
 
 const enum Figure {

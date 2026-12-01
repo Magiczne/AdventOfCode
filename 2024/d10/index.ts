@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs'
 
 import { runExamples, runSolution } from '@magiczne/advent-of-code-ts-core/aoc'
 import { Vec2 } from '@magiczne/advent-of-code-ts-core/math'
-import { unique } from 'radash'
+import { unique } from 'radashi'
 
 interface Input {
   map: ReadonlyArray<ReadonlyArray<number>>

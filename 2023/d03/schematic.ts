@@ -1,5 +1,5 @@
 import { isNumeric } from '@magiczne/advent-of-code-ts-core/string'
-import { range } from 'radash'
+import { range } from 'radashi'
 
 interface Point {
   x: number
