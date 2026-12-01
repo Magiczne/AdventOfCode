@@ -4,7 +4,7 @@ runAll({
   command(year, dayDirectory) {
     return `yarn aoc ${year}/${dayDirectory}`
   },
-  year: 2025,
+  year: 2018,
   skippedBecauseTooLong: [],
   skippedBecauseManual: [],
 })
