@@ -3,7 +3,7 @@
     "forceConsistentCasingInFileNames": true,
     "lib": ["ESNext"],
     "module": "ESNext",
-    "moduleResolution": "node",
+    "moduleResolution": "bundler",
     "noImplicitAny": true,
     "noImplicitOverride": true,
     "noFallthroughCasesInSwitch": true,
@@ -13,6 +13,7 @@
     "skipLibCheck": true,
     "strict": false,
     "target": "ESNext",
+    "types": ["node"],
     "useUnknownInCatchVariables": true
   }
 }

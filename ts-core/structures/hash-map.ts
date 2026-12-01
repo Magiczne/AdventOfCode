@@ -25,6 +25,29 @@ class HashMap<K, V> implements Map<K, V> {
     return this.items[this.hashFn(key)]
   }
 
+  getOrInsert(key: K, defaultValue: V): V {
+    const value = this.get(key)
+    if (value) {
+      return value
+    }
+
+    this.set(key, defaultValue)
+
+    return defaultValue
+  }
+
+  getOrInsertComputed(key: K, callback: (key: K) => V): V {
+    const value = this.get(key)
+    if (value) {
+      return value
+    }
+
+    const computedValue = callback(key)
+    this.set(key, computedValue)
+
+    return computedValue
+  }
+
   has(key: K): boolean {
     return this.hashFn(key) in this.items
   }

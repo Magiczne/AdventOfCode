@@ -20,6 +20,8 @@ const part2 = (data: ReadonlyArray<number>): number => {
 
     valueSeen.set(value, true)
   }
+
+  return -1
 }
 
 const reader = (file: string): ReadonlyArray<number> => {

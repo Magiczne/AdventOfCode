@@ -15,7 +15,7 @@ const part1 = (data: ReadonlyArray<string>): number => {
     }, 1)
 }
 
-const part2 = (data: ReadonlyArray<number>): number => {
+const part2 = (data: ReadonlyArray<string>): number => {
   return Object.entries(counting(data, item => item))
     .toSorted((lhs, rhs) => {
       return lhs[1] - rhs[1]

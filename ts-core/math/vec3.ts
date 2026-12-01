@@ -5,7 +5,7 @@ class Vec3 implements IVec3 {
   public y: number
   public z: number
 
-  constructor({ x, y, z } = { x: 0, y: 0, z: 0 }) {
+  constructor({ x, y, z }: IVec3 = { x: 0, y: 0, z: 0 }) {
     this.x = x
     this.y = y
     this.z = z
@@ -35,7 +35,7 @@ class Vec3 implements IVec3 {
     return new Vec3({
       x: this.x,
       y: this.y,
-      y: this.z,
+      z: this.z,
     })
   }
 
