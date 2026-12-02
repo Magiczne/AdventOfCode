@@ -16,7 +16,7 @@ Some editions were finished later, or even done in a different time (for example
 | [2023](2023) | [TypeScript][lang-ts] | 20/50 🗒️ | With some help from [Radashi][lib-radashi] and [Ramda][lib-ramda] |
 | [2024](2024) | [TypeScript][lang-ts] | 50/50 ⭐ | With some help from [Radashi][lib-radashi]                        |
 | [2025](2025) | [TypeScript][lang-ts] | 24/24 ⭐ | With some help from [Radashi][lib-radashi]                        |
-| [2026](2026) | [TypeScript][lang-ts] | 02/24 ⭐ | With some help from [Radashi][lib-radashi]                        |
+| [2026](2026) | [TypeScript][lang-ts] | 04/24 ⭐ | With some help from [Radashi][lib-radashi]                        |
 
 
 [lang-c#]: https://learn.microsoft.com/pl-pl/dotnet/csharp/
