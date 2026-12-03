@@ -1,5 +1,7 @@
 import type { IVec2 } from '../types'
 
+import { Box2 } from './box2'
+
 class Vec2 implements IVec2 {
   public x: number
   public y: number
@@ -25,6 +27,10 @@ class Vec2 implements IVec2 {
 
   inside(topLeft: IVec2, bottomRight: IVec2): boolean {
     return this.x >= topLeft.x && this.x <= bottomRight.x && this.y >= topLeft.y && this.y <= bottomRight.y
+  }
+
+  insideBox(box: Box2): boolean {
+    return this.inside(box.from, box.to)
   }
 
   equals(other: IVec2): boolean {
